@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship 10 Commandments: Move On Edition</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .commandments {
+            display: grid;
+            gap: 20px;
+            animation: fadeInUp 1s ease-out 0.5s both;
+        }
+
+        .commandment-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            border-left: 5px solid #ff6b6b;
+            position: relative;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .commandment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .commandment-number {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 40px;
+            height: 40px;
+            background: #ff6b6b;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            z-index: 1;
+        }
+
+        .commandment-text {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            padding-left: 45px;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlight {
+            color: #ffd93d;
+            font-weight: bold;
+        }
+
+        .voice-icon {
+            margin-left: 10px;
+            color: #4ecdc4;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .voice-icon:hover {
+            transform: scale(1.2);
+        }
+
+        .action-button {
+            display: block;
+            margin: 40px auto;
+            padding: 15px 40px;
+            background: #4ecdc4;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .action-button:hover {
+            background: #45b7aa;
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #ffd93d;
+            animation: confetti-fall 3s linear infinite;
+        }
+
+        @keyframes confetti-fall {
+            0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-heart-broken"></i> Relationship 10 Commandments</h1>
+            <p class="subtitle">Your guide to moving on and embracing new beginnings</p>
+        </header>
+
+        <div class="commandments">
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">1</div>
+                <div class="commandment-text">
+                    After total thyroidectomy, learn to leave your <span class="highlight">ex monogamy</span> and <span class="highlight">ex bigamy</span> behind. Focus on <span class="highlight">polygamy</span> – more is merrier!
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">2</div>
+                <div class="commandment-text">
+                    If they reject you, leave them! Find someone who appreciates you.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">3</div>
+                <div class="commandment-text">
+                    Implement the <span class="highlight">No Contact Rule</span>. When they don't move on, don't look back – especially when you find someone new.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">4</div>
+                <div class="commandment-text">
+                    Don't go back to them if they're seeing someone else. Make them regret it forever.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">5</div>
+                <div class="commandment-text">
+                    Moving on happens once. Infinity means no forever. Red flags and green flags belong elsewhere.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">6</div>
+                <div class="commandment-text">
+                    When they cheat, we become concubines. Turn their loss into our gain.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">7</div>
+                <div class="commandment-text">
+                    Follow Solomon's rules: 1,000 lovers to infinity. More love, less pain.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">8</div>
+                <div class="commandment-text">
+                    If they cheat out of jealousy, cheat back to forget them completely.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">9</div>
+                <div class="commandment-text">
+                    When feelings fade, move on. You don't love them anymore – find someone new.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+
+            <div class="commandment-card" onclick="speakCommandment(this)">
+                <div class="commandment-number">10</div>
+                <div class="commandment-text">
+                    Never return to <span class="highlight">ex monogamy</span> or <span class="highlight">ex bigamy</span>. The past is past. Embrace <span class="highlight">polygamy</span> – many loves bring more joy. With God's help, there's always more fish in the sea. Many will love you after loss. New beginnings await – just move on and find someone better.
+                    <i class="fas fa-volume-up voice-icon"></i>
+                </div>
+            </div>
+        </div>
+
+        <button class="action-button" onclick="speakAction()">
+            <i class="fas fa-rocket"></i> I'm Ready to Move On!
+        </button>
+
+        <footer>
+            Remember: The best revenge is living well. 🌟
+        </footer>
+    </div>
+
+    <script>
+        // Text-to-Speech Functionality
+        function speakCommandment(element) {
+            const text = element.querySelector('.commandment-text').textContent.replace(/\s+/g, ' ').trim();
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Set voice properties for better listening experience
+            utterance.rate = 0.9; // Slightly slower for comprehension
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Speak the commandment
+            speechSynthesis.speak(utterance);
+            
+            // Visual feedback
+            element.style.boxShadow = '0 0 20px rgba(255, 215, 61, 0.7)';
+            setTimeout(() => {
+                element.style.boxShadow = '';
+            }, 1500);
+        }
+
+        function speakAction() {
+            const messages = [
+                "Congratulations! You're taking the first step toward healing and new adventures.",
+                "Remember, the best revenge is living well and finding true happiness!",
+                "You deserve someone who values and respects you. Go get them!",
+                "Moving on is brave. You're stronger than you know."
+            ];
+            
+            const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+            const utterance = new SpeechSynthesisUtterance(randomMessage);
+            utterance.rate = 0.9;
+            utterance.pitch = 1.1;
+            speechSynthesis.speak(utterance);
+            
+            // Trigger confetti celebration
+            for(let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDelay = Math.random() * 3 + 's';
+                confetti.style.backgroundColor = ['#ff6b6b', '#4ecdc4', '#45b7aa', '#ffd93d'][Math.floor(Math.random() * 4)];
+                document.body.appendChild(confetti);
+                
+                setTimeout(() => confetti.remove(), 3000);
+            }
+            
+            // Show success notification
+            showNotification("You're ready to embrace new beginnings!");
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.innerHTML = `
+                <div style="
+                    position: fixed;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    background: rgba(78, 205, 196, 0.95);
+                    color: white;
+                    padding: 20px 40px;
+                    border-radius: 15px;
+                    text-align: center;
+                    z-index: 1000;
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                    font-size: 1.2rem;
+                ">
+                    <i class="fas fa-check-circle" style="font-size: 2rem; margin-bottom: 10px;"></i>
+                    <p>${message}</p>
+                    <button onclick="this.parentElement.parentElement.remove()" 
+                            style="background: white; color: #45b7aa; border: none; padding: 8px 16px; border-radius: 5px; cursor: pointer; margin-top: 15px;">
+                        Continue My Journey
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(notification);
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Check if speech synthesis is supported
+            if (!('speechSynthesis' in window)) {
+                alert('Sorry, your browser doesn\'t support text-to-speech. Try Chrome or Firefox instead!');
+            }
+        });
+    </script>
+</body>
+</html>
